@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://brk8vr8at3pu5"]
+
+[ext_resource type="PackedScene" uid="uid://ds0j04udt5of5" path="res://QueBall.blend" id="1_6mird"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_7848c"]
+radius = 0.029
+
+[node name="cue ball" type="RigidBody3D" groups=["ballz", "cue_ball"]]
+
+[node name="QueBall" parent="." instance=ExtResource("1_6mird")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5011904e-05, -0.00016093627, -0.00035331445)
+shape = SubResource("SphereShape3D_7848c")
+
+[editable path="QueBall"]

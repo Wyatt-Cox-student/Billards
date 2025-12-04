@@ -1,0 +1,14 @@
+[gd_scene load_steps=3 format=3 uid="uid://beoyg1y50hy3q"]
+
+[ext_resource type="PackedScene" uid="uid://bl60m1yonn4l8" path="res://Ball1.blend" id="1_qmyv5"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_7848c"]
+radius = 0.029
+
+[node name="ball1" type="RigidBody3D" groups=["Number_balls", "ballz"]]
+
+[node name="Ball1" parent="." instance=ExtResource("1_qmyv5")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5011904e-05, -0.00016093627, -0.00035331445)
+shape = SubResource("SphereShape3D_7848c")
